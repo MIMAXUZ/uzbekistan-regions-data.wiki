@@ -39,8 +39,8 @@ Last Updated On : 29th december 2020
 
 ## Notes
 ```
-Введенные данные были созданы с использованием Википедии и https://github.com/kenjebaev/regions. 
-Некоторые районы и города, кварталы могут быть исключены.
+There may be gaps between this information. 
+Let us know if the information is incorrect or not entered!
 ```
 
 ## Contributors
