@@ -2,7 +2,7 @@
 Change logs for this version
 
 ### Added Village table:
-- **villages** table added. Villages and towns belonging to each district and city are now included in this table (previously it was part of the **quarters **table and was outdated).
+- **villages** table added. Villages and towns belonging to each district and city are now included in this table (previously it was part of the **quarters** table and was outdated).
 - Ko‘kdala tumani = (Qashqadaryo viloyati)
 
 ### Removed Duplicate & Uknown Data:
