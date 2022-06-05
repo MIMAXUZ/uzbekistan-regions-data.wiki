@@ -1,4 +1,5 @@
-## Change logs (UPDATED AT 5th June 2022)
+## Updated on 5th June 2022
+Change logs for this version
 
 ### Added Village table:
 - **villages** table added. Villages and towns belonging to each district and city are now included in this table (previously it was part of the **quarters **table and was outdated).
@@ -21,7 +22,9 @@ XML version completed. Now you can use XML version.
 Note! SQL Server version migrated from MySQL using MICROSOFT SQL SERVER MIGRATION ASSISTANT FOR MYSQL, V8.16
 ```
 
-## Change logs (UPDATED AT 13th March 2021)
+## Updated on 13th March 2021
+Change logs for this version
+
 ```
 Fixed known bugs:
  — G‘ozg‘on shahar => G‘ozg‘on shahar  	(Navoiy viloyati)
@@ -35,8 +38,9 @@ XML version completed. Now you can use XML version.
 Note! SQL Server version migrated from MySQL using MICROSOFT SQL SERVER MIGRATION ASSISTANT FOR MYSQL, V8.16
 ```
 
+## Updated on 24th February 2021
+Change logs for this version
 
-## Change logs (UPDATED AT 24th February 2021)
 ```
 Added new districts:
  — Davlatobod tumani (Namangan viloyati)
