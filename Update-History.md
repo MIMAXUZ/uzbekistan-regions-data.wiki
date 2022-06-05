@@ -17,6 +17,9 @@ Change logs for this version
 ### Deprecated:
  - The **quarters** table has now been removed in XML, JSON and CSV formats as the data is outdated and no new data has been collected. However, it was saved in MySQL and MSSQL backups (will be removed in the next update).
 
+### Known issues:
+There may be mistakes in the Russian version of the data. If you find mistakes in the information in Russian, please let us know!
+
 ```
 XML version completed. Now you can use XML version.
 Note! SQL Server version migrated from MySQL using MICROSOFT SQL SERVER MIGRATION ASSISTANT FOR MYSQL, V8.16
