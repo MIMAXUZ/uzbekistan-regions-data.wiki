@@ -1,3 +1,26 @@
+## Change logs (UPDATED AT 5th June 2022)
+
+### Added Village table:
+- **villages** table added. Villages and towns belonging to each district and city are now included in this table (previously it was part of the **quarters **table and was outdated).
+- Ko‘kdala tumani = (Qashqadaryo viloyati)
+
+### Removed Duplicate & Uknown Data:
+ - Andijon shahri (ID = 38) => (Andijon viloyati),
+ - Bandixon tumani (ID = 223) => (Surxandaryo viloyati)
+
+### Fixed known bugs:
+ - Karman => Karmana tumani (Navoiy viloyati),
+ — Shahrisabz shahar => Shahrisabz shahri ( Qashqadaryo viloyati),
+ - Sariosiy tumani => Sariosiyo tumani (Surxandaryo Viloyati)
+
+### Deprecated:
+ - The **quarters** table has now been removed in XML, JSON and CSV formats as the data is outdated and no new data has been collected. However, it was saved in MySQL and MSSQL backups (will be removed in the next update).
+
+```
+XML version completed. Now you can use XML version.
+Note! SQL Server version migrated from MySQL using MICROSOFT SQL SERVER MIGRATION ASSISTANT FOR MYSQL, V8.16
+```
+
 ## Change logs (UPDATED AT 13th March 2021)
 ```
 Fixed known bugs:
