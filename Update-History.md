@@ -21,7 +21,6 @@ Change logs for this version
 There may be mistakes in the Russian version of the data. If you find mistakes in the information in Russian, please let us know!
 
 ```
-XML version completed. Now you can use XML version.
 Note! SQL Server version migrated from MySQL using MICROSOFT SQL SERVER MIGRATION ASSISTANT FOR MYSQL, V8.16
 ```
 
