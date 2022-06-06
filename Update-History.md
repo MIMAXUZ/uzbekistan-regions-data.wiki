@@ -10,9 +10,9 @@ Change logs for this version
  - Bandixon tumani (ID = 223) => (Surxandaryo viloyati)
 
 ### Fixed known bugs:
- - Karman => Karmana tumani (Navoiy viloyati),
- — Shahrisabz shahar => Shahrisabz shahri ( Qashqadaryo viloyati),
- - Sariosiy tumani => Sariosiyo tumani (Surxandaryo Viloyati)
+- Karman => Karmana tumani (Navoiy viloyati),
+- Shahrisabz shahar => Shahrisabz shahri ( Qashqadaryo viloyati),
+- Sariosiy tumani => Sariosiyo tumani (Surxandaryo Viloyati)
 
 ### Deprecated:
  - The **quarters** table has now been removed in XML, JSON and CSV formats as the data is outdated and no new data has been collected. However, it was saved in MySQL and MSSQL backups (will be removed in the next update).
