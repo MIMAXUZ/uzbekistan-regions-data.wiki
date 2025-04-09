@@ -11,6 +11,10 @@ Change logs for this version
 
 ### Deprecated:
 The quarters table's data has now been removed in all formats as the data is outdated and no new data has been collected. However, it was saved in MSSQL backup (will be removed in the next update).
+
+### Note
+```We have also updated the primary keys and links. Please be careful when comparing data!```
+
 Enjoy! :)
 
 ## Updated on 5th June 2022
