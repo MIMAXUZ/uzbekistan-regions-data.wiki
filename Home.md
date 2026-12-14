@@ -1,47 +1,58 @@
+# 🌍 Uzbekistan Regions Data
 
-# 🌍 Regions, Districts &amp; Quarters Database
+Open database of the regions, districts, towns and villages of Uzbekistan with **SOATO codes** and names in **Uzbek (Latin)**, **Uzbek (Cyrillic)** and **Russian**.
 
-Full Database of regions Uzbekistan available in JSON, SQL  &amp; CSV Format All Regions, Districts &amp; Quarters with Latin, Cyrillic and Russian versions.
+> 🆕 **Last updated: 14th December 2026.** Synchronized with the latest SOATO classifier. See [Update History](https://github.com/MIMAXUZ/uzbekistan-regions-data/wiki/Update-History).
 
+## Documentation
 
-## Formats Available
-- JSON
-- SQL
-- XML (Done)
-- PLIST (Soon)
-- YAML (Soon)
-- CSV
+| Page | What is inside |
+| :--- | :--- |
+| [Data Structure](https://github.com/MIMAXUZ/uzbekistan-regions-data/wiki/Data-Structure) | Tables, columns, relations and how SOATO codes work |
+| [Usage](https://github.com/MIMAXUZ/uzbekistan-regions-data/wiki/Usage) | Download links and examples for JavaScript, Python and MySQL |
+| [Update History](https://github.com/MIMAXUZ/uzbekistan-regions-data/wiki/Update-History) | What changed in each version |
 
-## Distribution Files Info
-File | JSON | SQL | XML | PLIST | YAML | CSV
-:------------ | :-------------| :-------------| :------------- |:-------------|:-------------|:-------------
-Regions / Cities | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:
-Districts | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:
-Quarters | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:
+## At a glance
 
-## Database Backups
-File | MySQL >= 5.6 | SQL Server >= 2017
-:------------ | :-------------| :-------------
-regions_mysql.sql | :white_check_mark: | N/A 
-UzbekistanDB.bak | N/A | :white_check_mark: 
+| Table | Records | Content |
+| :--- | ---: | :--- |
+| `regions` | 14 | Regions, Tashkent city and the Republic of Karakalpakstan |
+| `districts` | 209 | Districts and cities of regional subordination |
+| `villages` | 2,645 | Towns, settlements and rural citizens' assemblies |
+| `quarters` | 0 | Deprecated, kept empty for compatibility |
 
-# Database Scheme Diagram
+## Files
 
-![Области, города, поселки, районы узбекистана ](https://github.com/MIMAXUZ/uzbekistan-regions-data/blob/master/database_scheme.png )
+| Table | JSON | CSV | XML | MySQL | MSSQL |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| `regions` | ✅ | ✅ | ✅ | ✅ | ⚠️ |
+| `districts` | ✅ | ✅ | ✅ | ✅ | ⚠️ |
+| `villages` | ✅ | ✅ | ✅ | ✅ | ⚠️ |
 
+⚠️ The MSSQL backup (`UzbekistanDB.bak`) contains **older data** and was not updated in this version. PLIST and YAML are planned.
 
-## Insights
-Total Regions : 14 <br>
-Total Regions/Cities : 209 <br>
-Total Towns/Districts : 2,645 <br>
+## Regions
 
-Last Updated On : 14th December 2026
+| ID | SOATO | Uzbek | Russian | Districts / cities | Towns / villages |
+| ---: | ---: | :--- | :--- | ---: | ---: |
+| 2 | 1703 | Andijon viloyati | Андижанская область | 16 | 184 |
+| 3 | 1706 | Buxoro viloyati | Бухарская область | 13 | 198 |
+| 4 | 1708 | Jizzax viloyati | Джизакская область | 13 | 147 |
+| 5 | 1710 | Qashqadaryo viloyati | Кашкадарьинская область | 16 | 277 |
+| 6 | 1712 | Navoiy viloyati | Навоийская область | 11 | 109 |
+| 7 | 1714 | Namangan viloyati | Наманганская область | 14 | 219 |
+| 8 | 1718 | Samarqand viloyati | Самаркандская область | 16 | 224 |
+| 5723 | 1722 | Surxondaryo viloyati | Сурхандарьинская область | 15 | 235 |
+| 10 | 1724 | Sirdaryo viloyati | Сырдарьинская область | 11 | 96 |
+| 11 | 1726 | Toshkent shahri | город Ташкент | 13 | 2 |
+| 12 | 1727 | Toshkent viloyati | Ташкентская область | 22 | 251 |
+| 13 | 1730 | Farg'ona viloyati | Ферганская область | 19 | 366 |
+| 14 | 1733 | Xorazm viloyati | Хорезмская область | 13 | 155 |
+| 15 | 1735 | Qoraqalpog'iston Respublikasi | Республика Каракалпакстан | 17 | 182 |
 
-## Notes
-```
-There may be gaps between this information. 
-Let us know if the information is incorrect or not entered!
-```
+## Found a mistake?
+
+There may be gaps in the data. Please [open an issue](https://github.com/MIMAXUZ/uzbekistan-regions-data/issues) with the record ID and the correct name.
 
 ## Contributors
 
@@ -88,5 +99,3 @@ Contributions of any kind welcome! We look forward to all the helpers...
 Suggestions & Feedbacks are Most Welcome
 oktam[at]yaqubov[dot]info
 ```
-
-That's all Folks. Enjoy😊!
