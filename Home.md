@@ -32,10 +32,10 @@ UzbekistanDB.bak | N/A | :white_check_mark:
 
 ## Insights
 Total Regions : 14 <br>
-Total Regions/Cities : 204 <br>
-Total Towns/Districts : 11,184+ <br>
+Total Regions/Cities : 209 <br>
+Total Towns/Districts : 2,645 <br>
 
-Last Updated On : 29th december 2020
+Last Updated On : 14th December 2026
 
 ## Notes
 ```
